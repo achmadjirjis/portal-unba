@@ -1,0 +1,45 @@
+
+   PASS  Tests\Feature\AcademicCalendarTest
+  ✓ filter semester ganjil tidak menampilkan agenda genap                0.20s  
+  ✓ filter tahun akademik dan kategori                                   0.03s  
+  ✓ bawaan filter adalah semester berjalan                               0.02s  
+  ✓ agenda draf tidak tampil di publik                                   0.02s  
+  ✓ aturan semester berjalan dan status agenda                           0.01s  
+
+   PASS  Tests\Feature\AcademicEventCrudTest
+  ✓ admin dapat menambah agenda dan slug terbentuk                       0.03s  
+  ✓ validasi server menolak data tidak valid                             0.01s  
+  ✓ editor dapat mengubah dan menghapus agenda                           0.01s  
+
+   PASS  Tests\Feature\AuthTest
+  ✓ tamu diarahkan ke login saat membuka admin                           0.01s  
+  ✓ pengguna dapat login dengan data benar                               0.02s  
+  ✓ login ditolak bila kata sandi salah                                  0.21s  
+  ✓ login dibatasi setelah lima kali gagal                               1.02s  
+  ✓ pengguna dapat logout                                                0.01s  
+
+   PASS  Tests\Feature\NewsCrudTest
+  ✓ slug berita selalu unik                                              0.02s  
+  ✓ gambar berita tersimpan di disk unggahan                             0.03s  
+  ✓ unggahan selain gambar ditolak                                       0.01s  
+
+   PASS  Tests\Feature\PublicPagesTest
+  ✓ semua halaman publik utama dapat dibuka                              0.07s  
+  ✓ detail berita dibuka lewat slug dan draf tidak tampil                0.02s  
+  ✓ daftar berita memakai paginasi                                       0.03s  
+  ✓ pencarian berita berdasarkan judul                                   0.01s  
+
+   PASS  Tests\Feature\RoleAccessTest
+  ✓ editor ditolak 403 pada manajemen pengguna                           0.02s  
+  ✓ editor ditolak 403 pada modul khusus admin                           0.01s  
+  ✓ editor boleh mengelola konten                                        0.04s  
+  ✓ admin boleh membuka semua modul                                      0.07s  
+
+   PASS  Tests\Feature\UserManagementTest
+  ✓ admin dapat menambah pengguna editor                                 0.02s  
+  ✓ admin tidak dapat menghapus akunnya sendiri                          0.01s  
+  ✓ admin tidak dapat mengubah perannya sendiri                          0.01s  
+
+  Tests:    27 passed (141 assertions)
+  Duration: 2.10s
+

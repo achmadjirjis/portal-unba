@@ -1,0 +1,15 @@
+/vendor
+/node_modules
+/tests
+/docs
+/design
+/storage/logs/*
+/storage/app/public/*
+/storage/framework/views/*
+/public/storage
+/database/database.sqlite
+/database/seeders/images
+.env
+.env.*
+!.env.example
+*.log

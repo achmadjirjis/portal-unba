@@ -1,0 +1,45 @@
+PUSTAKA (LIBRARIES) — Portal UNBA, UAS Praktik Web Project 1
+Achmad Jirjis Aftirilla — C050425001 — SIKC-3A
+================================================================
+
+[Runtime]
+PHP >= 8.3 (laptop: PHP 8.4.28), PHP 8.4 di Vercel (vercel-php@0.8.0)
+Node.js >= 20 (laptop: v24.16.0, build aset)
+MySQL lokal: MariaDB 10.4.32 bawaan XAMPP / PostgreSQL Supabase (online)
+
+[Composer - require]
+laravel/framework                  ^13.17       (terpasang 13.49.0)
+laravel/tinker                     ^3.0         (terpasang 3.2.0)
+league/flysystem-aws-s3-v3         ^3.0         (terpasang 3.35.3)
+php                                ^8.3         (terpasang 8.4.28)
+
+[Composer - require-dev]
+fakerphp/faker                     ^1.23       
+laravel/pail                       ^1.2.5      
+laravel/pao                        ^1.0.6      
+laravel/pint                       ^1.27       
+mockery/mockery                    ^1.6        
+nunomaduro/collision               ^8.6        
+phpunit/phpunit                    ^12.5.12    
+
+[NPM - dependencies]
+@alpinejs/collapse                       ^3.17.6    (terpasang 3.17.6)
+@fontsource-variable/plus-jakarta-sans   ^5.3.1     (terpasang 5.3.1)
+alpinejs                                 ^3.17.6    (terpasang 3.17.6)
+
+[NPM - devDependencies]
+@tailwindcss/vite                        ^4.0.0     (terpasang 4.3.5)
+concurrently                             ^10.0.3    (terpasang 10.1.0)
+laravel-vite-plugin                      ^3.1       (terpasang 3.2.1)
+tailwindcss                              ^4.0.0     (terpasang 4.3.5)
+vite                                     ^8.0.0     (terpasang 8.4.4)
+
+[Layanan & alat]
+Claude (agen AI: kode awal, draf laporan, dan video)
+Google Stitch (desain UI) + Stitch MCP
+Antigravity IDE (agen + MCP)
+OpenCode (agen terminal, npm: opencode-ai)
+Supabase (PostgreSQL, Storage S3)
+Vercel (hosting, runtime vercel-php)
+GitHub (repositori)
+Ikon: Lucide (lisensi ISC), font: Plus Jakarta Sans (OFL)
