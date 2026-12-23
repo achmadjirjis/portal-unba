@@ -5,7 +5,7 @@ Achmad Jirjis Aftirilla — C050425001 — SIKC-3A
 [Runtime]
 PHP >= 8.3 (laptop: PHP 8.4.28), PHP 8.4 di Vercel (vercel-php@0.8.0)
 Node.js >= 20 (laptop: v24.16.0, build aset)
-MySQL lokal: MariaDB 10.4.32 bawaan XAMPP / PostgreSQL Supabase (online)
+MySQL lokal (XAMPP, MariaDB 10.4.32) / PostgreSQL Supabase (online)
 
 [Composer - require]
 laravel/framework                  ^13.17       (terpasang 13.49.0)
